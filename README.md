@@ -1,4 +1,4 @@
-# Домашнее задание «Микросервисы: подходы»
+# Домашнее задание «Микросервисы: подходы» - Юртаева Софья Вячеславовна
 
 [Условия задания](https://github.com/netology-code/micros-homeworks/blob/main/11-microservices-03-approaches.md)
 
